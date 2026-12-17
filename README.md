@@ -73,7 +73,7 @@
 <img src="https://img.shields.io/badge/OOAD-A855F7?style=for-the-badge" alt="OOAD"/>
 <img src="https://img.shields.io/badge/SDLC-6366F1?style=for-the-badge" alt="SDLC"/>
 <img src="https://img.shields.io/badge/Agile-00B8D9?style=for-the-badge" alt="Agile"/>
-<img src="https://img.shields.io/badge/Deep_Learning_(CNN)-FF8A00?style=for-the-badge" alt="Deep Learning (CNN)"/>
+<img src="https://img.shields.io/badge/Computer_Networks-FF8A00?style=for-the-badge" alt="Computer Networks"/>
 
 </div>
 
